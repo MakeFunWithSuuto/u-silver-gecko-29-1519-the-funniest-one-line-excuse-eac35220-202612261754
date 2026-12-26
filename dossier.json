@@ -1,0 +1,11 @@
+{
+  "competition": "u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220",
+  "title": "Client Pitch Test on Slide 6",
+  "entrypoint": "main.ts",
+  "runtime": "node22",
+  "entry_txt": "I wasn't asleep—I was testing the pitch deck as a client. Bad news: we lose them on slide 6.",
+  "chars": 92,
+  "bytes": 94,
+  "deterministic": true,
+  "notes": "Clean, everyday workplace blurt-out excuse reframing nodding off as client-perspective deck testing with a deadpan punchline on slide 6."
+}
